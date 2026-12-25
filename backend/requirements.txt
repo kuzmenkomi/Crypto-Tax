@@ -22,7 +22,7 @@ coincurve==21.0.0
 colorama==0.4.6
 cryptography==50.0.0
 defusedxml==0.7.1
-dnspython==2.9.0
+dnspython==2.9.2
 duckdb==1.5.1
 email-validator==2.3.0
 et_xmlfile==2.0.0

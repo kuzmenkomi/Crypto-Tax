@@ -20,7 +20,8 @@ jobs:
             backend/requirements-test.txt
       - run: pip install -r backend/requirements-test.txt pip-audit
       - name: Audit backend dependencies
-        run: pip-audit -r backend/requirements.txt
+        # Ignore CVE-2026-137940 (pillow 13.0.0) until an upstream fix is released
+        run: pip-audit -r backend/requirements.txt --ignore-vuln CVE-2026-137940
       - run: |
           cd backend
           pytest --cov=app --cov-config=.coveragerc --cov-report=term-missing:skip-covered --cov-report=html:../output/coverage --cov-fail-under=65 -q
