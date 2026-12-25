@@ -1,23 +1,52 @@
-# Declairo
+<div align="center">
+  <img src="logo_site.png" alt="Declairo Logo" width="88" />
+  <h1>Declairo</h1>
+  <p>A personal project for tracking cryptocurrency transactions and estimating taxes. It brings transaction imports, portfolio views, reconciliation, and report exports into one web application.</p>
 
-A personal project for tracking cryptocurrency transactions and estimating taxes. It brings transaction imports, portfolio views, reconciliation, and report exports into one web application.
+  <p>
+    <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.11+" />
+    <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+    <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
+    <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  </p>
+</div>
+
+## Screenshots
+
+### Dashboard
+
+| Light Mode | Dark Mode |
+| :---: | :---: |
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Dashboard (Dark)](docs/screenshots/dashboard-dark.png) |
+
+### Transaction Management
+
+| Light Mode | Dark Mode |
+| :---: | :---: |
+| ![Transactions](docs/screenshots/transactions.png) | ![Transactions (Dark)](docs/screenshots/transactions-dark.png) |
+
+### Tax Reports
+
+| Light Mode | Dark Mode |
+| :---: | :---: |
+| ![Tax Reports](docs/screenshots/tax-report.png) | ![Tax Reports (Dark)](docs/screenshots/tax-report-dark.png) |
 
 ## Features
 
 - Import transactions from CSV files, exchanges, and blockchain wallets.
-- View portfolio balances and transaction history.
-- Calculate cost basis, gains, and losses.
-- Reconcile transactions and prepare tax reports.
+- View portfolio balances, realized/unrealized P&L, and transaction history.
+- Calculate cost basis, gains, and losses across supported tax jurisdictions (FIFO, LIFO, HIFO, Weighted Average).
+- Reconcile transactions, detect audit issues, and export tax reports (CSV/PDF).
+- Light and dark mode interface with multi-language support.
 
-Work in progress. Calculations require independent verification and do not replace professional tax advice.
-
-## Tech stack
+## Tech Stack
 
 **Frontend:** React, TypeScript, Vite, Tailwind CSS, TanStack Query, Recharts.
 
 **Backend:** Python, FastAPI, SQLAlchemy, Alembic, CCXT. SQLite is used for local development; the project also includes PostgreSQL, Redis, and Docker Compose configuration.
 
-## Run locally
+## Getting Started
 
 Prerequisites: Python 3.11+ and Node.js 22.12+. Run the following commands in PowerShell from the project root.
 
@@ -51,7 +80,7 @@ npm run dev
 
 Open <http://localhost:5173>. Vite proxies `/api` requests to the local backend.
 
-## Project structure
+## Project Structure
 
 - `frontend/` — web interface.
 - `backend/app/` — API, calculations, and integrations.
@@ -74,3 +103,7 @@ cd backend
 ```
 
 Frontend checks (from `frontend/`): `npm run typecheck`, `npm test -- --run`, and `npm run build`.
+
+## Disclaimer
+
+Work in progress. Calculations require independent verification and do not replace professional tax advice.
